@@ -13,13 +13,13 @@
   <style>
     body {
       font-family: 'Inter', sans-serif;
-    }
-    h1, h2, .brand-font {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-    }
-    /* Subtle animated gradient background with DC navy, slate & warm gold accents */
+    /* Subtle animated gradient background framing the crimson header */
     .dc-bg {
-      background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #0f2a3d 100%);
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #0f172a 100%);
+    }
+    /* Rich crimson/scarlet gradient inspired by the MacFarland logo */
+    .mms-header-bg {
+      background: linear-gradient(135deg, #991b1b 0%, #7f1d1d 55%, #450a0a 100%);
     }
     /* Soft glow behind the school logo so the BLACK GLOW image pops crisply */
     .logo-backdrop {
@@ -116,9 +116,9 @@
   <main class="w-full max-w-3xl bg-white rounded-3xl shadow-2xl overflow-hidden border border-slate-200/80">
     
     <!-- Header Banner -->
-    <header class="relative bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900 text-white px-6 pt-10 pb-8 text-center">
-      <!-- Subtle decorative top accent bar (DC Gold & Teal vibe) -->
-      <div class="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-amber-400 via-teal-400 to-amber-400"></div>
+    <header class="relative mms-header-bg text-white px-6 pt-10 pb-8 text-center">
+      <!-- Subtle decorative top accent bar (Gold & warm white accent) -->
+      <div class="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-amber-400 via-amber-200 to-amber-400"></div>
 
       <!-- School Logo Container (light crisp backdrop so the logo stands out) -->
       <div class="mx-auto w-36 h-36 sm:w-44 sm:h-44 rounded-3xl logo-backdrop flex items-center justify-center p-3 mb-5 transition-transform duration-300 hover:scale-105">
@@ -137,7 +137,7 @@
       <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-white">
         MacFarland Middle School PTO
       </h1>
-      <p class="mt-2 text-sm sm:text-base text-slate-300 max-w-xl mx-auto leading-relaxed">
+      <p class="mt-2 text-sm sm:text-base text-red-100 max-w-xl mx-auto leading-relaxed">
         Welcome, MacFarland families, teachers, and neighbors! Here is your one-stop hub for supporting our students, staying connected, and getting involved.
       </p>
 
@@ -165,11 +165,9 @@
           <h2 class="text-xl font-bold text-slate-900">Quick Links &amp; Support</h2>
           <p class="text-sm text-slate-500">Tap any button to donate, shop, sign up, or follow along.</p>
         </div>
-        <!-- 
         <span class="inline-flex items-center gap-1.5 text-xs font-medium text-teal-700 bg-teal-50 border border-teal-200 px-3 py-1 rounded-full self-start sm:self-auto">
           ✨ Updated for School Year
-        </span> 
-        -->
+        </span>
       </div>
 
       <!-- Responsive Table Wrapper (becomes card stack on mobile) -->
@@ -184,31 +182,31 @@
           </thead>
           <tbody class="divide-y divide-slate-100 text-sm">
 
-
-
-            <!-- EDIT ROW: WhatsApp Group
-                 Replace "https://chat.whatsapp.com/YOUR_INVITE_CODE_HERE" with your real invite link -->
+            <!-- =================================================================
+                 EDIT ROW 1: VENMO
+                 Replace "https://venmo.com/YOUR-HANDLE" and "@YOUR-HANDLE" below
+                 ================================================================= -->
             <tr class="hover:bg-slate-50/90 transition-colors">
               <td class="py-4 px-4 sm:px-5" data-label="Resource">
                 <div class="flex items-center gap-3">
-                  <div class="w-10 h-10 rounded-xl bg-[#25D366]/15 text-[#128C7E] flex items-center justify-center text-lg shrink-0 font-bold">
-                    💬
+                  <div class="w-10 h-10 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center text-lg shrink-0 font-bold">
+                    💸
                   </div>
                   <div>
-                    <div class="font-bold text-slate-900">PTO WhatsApp Group</div>
-                    <div class="text-xs text-slate-500 sm:hidden">Parent community chat</div>
+                    <div class="font-bold text-slate-900">Venmo</div>
+                    <div class="text-xs text-slate-500 sm:hidden">@YOUR-HANDLE</div>
                   </div>
                 </div>
               </td>
               <td class="py-4 px-4 text-slate-600 hidden sm:table-cell" data-label="Details">
-                Join our parent community chat for updates &amp; reminders
+                Quick donations &amp; event fees via <span class="font-semibold text-slate-800">@YOUR-HANDLE</span>
               </td>
               <td class="py-4 px-4 sm:px-5 text-right whitespace-nowrap" data-label="Action">
                 <a 
                   href="https://chat.whatsapp.com/Kmw0pZ6yqXCG4l7FRsuUXk" 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  class="action-btn inline-flex items-center gap-1.5 bg-[#25D366] hover:bg-[#1ebe5d] text-slate-950 font-semibold px-4 py-2 rounded-xl text-xs sm:text-sm transition-colors shadow-sm"
+                  class="action-btn inline-flex items-center gap-1.5 bg-slate-800 hover:bg-slate-900 text-white font-semibold px-4 py-2 rounded-xl text-xs sm:text-sm transition-colors shadow-sm"
                 >
                   Join Chat
                 </a>
@@ -241,7 +239,7 @@
                   href="https://venmo.com/MacFarlandMSPTO" 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  class="action-btn inline-flex items-center gap-1.5 bg-sky-600 hover:bg-sky-700 text-white font-semibold px-4 py-2 rounded-xl text-xs sm:text-sm transition-colors shadow-sm"
+                  class="action-btn inline-flex items-center gap-1.5 bg-slate-800 hover:bg-slate-900 text-white font-semibold px-4 py-2 rounded-xl text-xs sm:text-sm transition-colors shadow-sm"
                 >
                   Open Venmo
                 </a>
@@ -272,7 +270,7 @@
                   href="https://macfarlandmspto.square.site" 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  class="action-btn inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-4 py-2 rounded-xl text-xs sm:text-sm transition-colors shadow-sm"
+                  class="action-btn inline-flex items-center gap-1.5 bg-slate-800 hover:bg-slate-900 text-white font-semibold px-4 py-2 rounded-xl text-xs sm:text-sm transition-colors shadow-sm"
                 >
                   Visit Store
                 </a>
@@ -302,13 +300,101 @@
                 <button 
                   type="button"
                   onclick="copyText('macfarlandmspto@gmail.com', 'Zelle email copied!')"
-                  class="action-btn inline-flex items-center gap-1.5 bg-purple-600 hover:bg-purple-700 text-white font-semibold px-4 py-2 rounded-xl text-xs sm:text-sm transition-colors shadow-sm cursor-pointer"
+                  class="action-btn inline-flex items-center gap-1.5 bg-slate-800 hover:bg-slate-900 text-white font-semibold px-4 py-2 rounded-xl text-xs sm:text-sm transition-colors shadow-sm cursor-pointer"
                 >
                   Copy Email
                 </button>
               </td>
             </tr>
 
+          <!-- 
+            =================================================================
+            EDIT ROW 4: VOLUNTEER SIGN-UP
+            Replace the href below with your SignUpGenius or Google Form link
+            =================================================================
+            <tr class="hover:bg-slate-50/90 transition-colors">
+              <td class="py-4 px-4 sm:px-5" data-label="Resource">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-lg shrink-0">
+                    🙌
+                  </div>
+                  <div>
+                    <div class="font-bold text-slate-900">Volunteer Sign-Up</div>
+                    <div class="text-xs text-slate-500 sm:hidden">Help at events &amp; classrooms</div>
+                  </div>
+                </div>
+              </td>
+              <td class="py-4 px-4 text-slate-600 hidden sm:table-cell" data-label="Details">
+                Sign up to help with school events, book fairs &amp; fundraisers
+              </td>
+              <td class="py-4 px-4 sm:px-5 text-right whitespace-nowrap" data-label="Action">
+                <a 
+                  href="https://www.signupgenius.com/YOUR-LINK" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  class="action-btn inline-flex items-center gap-1.5 bg-slate-800 hover:bg-slate-900 text-white font-semibold px-4 py-2 rounded-xl text-xs sm:text-sm transition-colors shadow-sm"
+                >
+                  Sign Up
+                </a>
+              </td>
+            </tr>
+          -->
+                 ================================================================= -->
+            <tr class="hover:bg-slate-50/90 transition-colors">
+              <td class="py-4 px-4 sm:px-5" data-label="Resource">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-xl bg-pink-100 text-pink-700 flex items-center justify-center text-lg shrink-0">
+                    📸
+                  </div>
+                  <div>
+                    <div class="font-bold text-slate-900">Instagram &amp; Social</div>
+                    <div class="text-xs text-slate-500 sm:hidden">@YOUR-INSTAGRAM</div>
+                  </div>
+                </div>
+              </td>
+              <td class="py-4 px-4 text-slate-600 hidden sm:table-cell" data-label="Details">
+                Photos, shout-outs &amp; updates from <span class="font-semibold text-slate-800">@YOUR-INSTAGRAM</span>
+              </td>
+              <td class="py-4 px-4 sm:px-5 text-right whitespace-nowrap" data-label="Action">
+                <a 
+                  href="https://instagram.com/YOUR-HANDLE" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  class="action-btn inline-flex items-center gap-1.5 bg-pink-600 hover:bg-pink-700 text-white font-semibold px-4 py-2 rounded-xl text-xs sm:text-sm transition-colors shadow-sm"
+                >
+                  Follow Us
+                </a>
+              </td>
+            </tr>
+
+            <!-- EDIT ROW: WhatsApp Group
+                 Replace "https://chat.whatsapp.com/YOUR_INVITE_CODE_HERE" with your real invite link -->
+            <tr class="hover:bg-slate-50/90 transition-colors">
+              <td class="py-4 px-4 sm:px-5" data-label="Resource">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-xl bg-[#25D366]/15 text-[#128C7E] flex items-center justify-center text-lg shrink-0 font-bold">
+                    💬
+                  </div>
+                  <div>
+                    <div class="font-bold text-slate-900">PTO WhatsApp Group</div>
+                    <div class="text-xs text-slate-500 sm:hidden">Parent community chat</div>
+                  </div>
+                </div>
+              </td>
+              <td class="py-4 px-4 text-slate-600 hidden sm:table-cell" data-label="Details">
+                Join our parent community chat for updates &amp; reminders
+              </td>
+              <td class="py-4 px-4 sm:px-5 text-right whitespace-nowrap" data-label="Action">
+                <a 
+                  href="https://chat.whatsapp.com/YOUR_INVITE_CODE_HERE" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  class="action-btn inline-flex items-center gap-1.5 bg-[#25D366] hover:bg-[#1ebe5d] text-slate-950 font-semibold px-4 py-2 rounded-xl text-xs sm:text-sm transition-colors shadow-sm"
+                >
+                  Join Chat
+                </a>
+              </td>
+            </tr>
 
           </tbody>
         </table>
@@ -318,7 +404,7 @@
       <p class="mt-5 text-center text-xs text-slate-500">
         Questions or ideas for the PTO? Email us at 
         <!-- EDIT EMAIL BELOW -->
-        <a href="mailto:macfarlandmspto@gmail.com" class="font-semibold text-blue-800 hover:underline">macfarlandmspto@gmail.com</a>.
+        <a href="mailto:pto-email@example.com" class="font-semibold text-blue-800 hover:underline">pto-email@example.com</a>.
       </p>
     </section>
 
